@@ -17,32 +17,11 @@ Tehran, Iran • [LinkedIn](https://linkedin.com/in/soleymanifar-amir) • [Emai
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | Java, Python, SQL, C++ |
+| **Languages** | Java, Python, SQL |
 | **Simulation & Distributed** | CloudSim, iFogSim, Discrete-Event Simulation Models |
 | **AI & Machine Learning** | PyTorch, Hugging Face, Transformers, Scikit-learn, Reinforcement Learning |
 | **Data & Deployment** | Pandas, NumPy, Docker, Flask APIs, Git, PostgreSQL |
 
----
-
-### 🚀 Featured Research Projects
-
-#### 🔹 [Multi-Agent Cloud Resource Management via RL](https://github.com/amirsoleymanifar/qlearning-cloud-task-scheduling)
-- **M.Sc. Thesis Project (2025):** Developed an autonomous task scheduling engine decoupling resource allocation into a coordinated multi-agent workflow.
-- **Simulation Benchmark:** Achieved **~80% makespan reduction** and **~70% energy savings** over standard baselines across heterogeneous CloudSim environments.
-- *Tech: Java, CloudSim 3.0, Q-Learning, Multi-Agent Systems*
-
-#### 🔹 [Persian Sentiment Analysis & Bias Evaluation](https://github.com/amirsoleymanifar)
-- Investigated representation bias and real-time inference robustness in transformer-based architectures with sparse labeled data.
-- Deployed lightweight Flask inference APIs for low-latency scoring.
-- *Tech: Python, Transformers (BERT), PyTorch, Flask*
-
----
-
-### 🎓 Academic Background
-- **M.Sc. in Software Engineering** | Islamic Azad University, Science and Research Branch (2021 – 2025)
-  - *Thesis:* A Unified Framework for Resource Management in Cloud Based on Intelligent Agents
-- **B.Sc. in Computer Engineering** | Islamic Azad University (2017 – 2021)
-  - *Thesis:* Integrating IoT and Fog Computing for Enhanced Patient Monitoring and Care
 
 ---
 
