@@ -1,7 +1,7 @@
-# Hi, I'm Amirhossein Soleymanifar 👋
+# Hi, I'm Amir Soleymanifar 👋
 
 **Software Engineer & Machine Learning Researcher**  
-Tehran, Iran • [LinkedIn](https://linkedin.com/in/soleymanifar-amir) • [Email](mailto:amirhossein.soleymanifar@example.com)
+Tehran, Iran • [LinkedIn](https://linkedin.com/in/soleymanifar-amir) • [Email](mmr.soleymanifar@gmail.com)
 
 ---
 
