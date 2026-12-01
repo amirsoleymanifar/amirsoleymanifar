@@ -7,9 +7,6 @@
 <p align="center">
   <a href="mailto:amirhossein.soleymanifar@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://linkedin.com/in/soleymanifar-amir"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/amirsoleymanifar"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
 ---
 
 I build intelligent systems designed to operate robustly in complex, distributed environments: multi-agent reinforcement learning, discrete-event simulation, automated resource orchestration, and bias-aware model evaluations.
